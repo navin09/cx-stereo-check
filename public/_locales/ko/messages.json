@@ -1,0 +1,64 @@
+{
+  "extensionName": {
+    "message": "Stereo Check"
+  },
+  "extensionDescription": {
+    "message": "헤드폰/이어폰 채널을 테스트하여 좌우가 올바르게 배치되었는지 확인합니다"
+  },
+  "appTitle": {
+    "message": "🎧 Stereo Check"
+  },
+  "subtitle": {
+    "message": "헤드폰 채널 테스트"
+  },
+  "leftButton": {
+    "message": "왼쪽"
+  },
+  "rightButton": {
+    "message": "오른쪽"
+  },
+  "stopButton": {
+    "message": "■ 정지"
+  },
+  "statusPlaying": {
+    "message": "재생 중: $CHANNEL$ 채널",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusIdle": {
+    "message": "버튼을 클릭하여 테스트"
+  },
+  "settingsButton": {
+    "message": "⚙ 설정"
+  },
+  "settingsTitle": {
+    "message": "설정"
+  },
+  "backButton": {
+    "message": "← 뒤로"
+  },
+  "themeLabel": {
+    "message": "테마"
+  },
+  "themeLight": {
+    "message": "라이트"
+  },
+  "themeDark": {
+    "message": "다크"
+  },
+  "volumeLabel": {
+    "message": "볼륨"
+  },
+  "frequencyLabel": {
+    "message": "주파수 (Hz)"
+  },
+  "left": {
+    "message": "왼쪽"
+  },
+  "right": {
+    "message": "오른쪽"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "extensionName": {
+    "message": "Stereo Check"
+  },
+  "extensionDescription": {
+    "message": "Test your headphone/earphone channels to ensure left and right are positioned correctly"
+  },
+  "appTitle": {
+    "message": "🎧 Stereo Check"
+  },
+  "subtitle": {
+    "message": "Test your headphone channels"
+  },
+  "leftButton": {
+    "message": "LEFT"
+  },
+  "rightButton": {
+    "message": "RIGHT"
+  },
+  "stopButton": {
+    "message": "■ STOP"
+  },
+  "statusPlaying": {
+    "message": "Playing: $CHANNEL$ channel",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusIdle": {
+    "message": "Click a button to test"
+  },
+  "settingsButton": {
+    "message": "⚙ Settings"
+  },
+  "settingsTitle": {
+    "message": "Settings"
+  },
+  "backButton": {
+    "message": "← Back"
+  },
+  "themeLabel": {
+    "message": "Theme"
+  },
+  "themeLight": {
+    "message": "Light"
+  },
+  "themeDark": {
+    "message": "Dark"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "frequencyLabel": {
+    "message": "Frequency (Hz)"
+  },
+  "left": {
+    "message": "LEFT"
+  },
+  "right": {
+    "message": "RIGHT"
+  }
+}

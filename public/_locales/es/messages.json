@@ -1,0 +1,64 @@
+{
+  "extensionName": {
+    "message": "Stereo Check"
+  },
+  "extensionDescription": {
+    "message": "Prueba los canales de tus auriculares para asegurarte de que el izquierdo y el derecho están posicionados correctamente"
+  },
+  "appTitle": {
+    "message": "🎧 Stereo Check"
+  },
+  "subtitle": {
+    "message": "Prueba los canales de tus auriculares"
+  },
+  "leftButton": {
+    "message": "IZQUIERDO"
+  },
+  "rightButton": {
+    "message": "DERECHO"
+  },
+  "stopButton": {
+    "message": "■ DETENERSE"
+  },
+  "statusPlaying": {
+    "message": "Reproduciendo: canal $CHANNEL$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusIdle": {
+    "message": "Haz clic en un botón para probar"
+  },
+  "settingsButton": {
+    "message": "⚙ Configuración"
+  },
+  "settingsTitle": {
+    "message": "Configuración"
+  },
+  "backButton": {
+    "message": "← Atrás"
+  },
+  "themeLabel": {
+    "message": "Tema"
+  },
+  "themeLight": {
+    "message": "Claro"
+  },
+  "themeDark": {
+    "message": "Oscuro"
+  },
+  "volumeLabel": {
+    "message": "Volumen"
+  },
+  "frequencyLabel": {
+    "message": "Frecuencia (Hz)"
+  },
+  "left": {
+    "message": "IZQUIERDO"
+  },
+  "right": {
+    "message": "DERECHO"
+  }
+}

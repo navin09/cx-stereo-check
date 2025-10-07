@@ -1,0 +1,64 @@
+{
+  "extensionName": {
+    "message": "Stereo Check"
+  },
+  "extensionDescription": {
+    "message": "ヘッドフォン/イヤホンのチャンネルをテストして、左右が正しく配置されているか確認します"
+  },
+  "appTitle": {
+    "message": "🎧 Stereo Check"
+  },
+  "subtitle": {
+    "message": "ヘッドフォンチャンネルをテスト"
+  },
+  "leftButton": {
+    "message": "左"
+  },
+  "rightButton": {
+    "message": "右"
+  },
+  "stopButton": {
+    "message": "■ 停止"
+  },
+  "statusPlaying": {
+    "message": "再生中: $CHANNEL$ チャンネル",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusIdle": {
+    "message": "ボタンをクリックしてテスト"
+  },
+  "settingsButton": {
+    "message": "⚙ 設定"
+  },
+  "settingsTitle": {
+    "message": "設定"
+  },
+  "backButton": {
+    "message": "← 戻る"
+  },
+  "themeLabel": {
+    "message": "テーマ"
+  },
+  "themeLight": {
+    "message": "ライト"
+  },
+  "themeDark": {
+    "message": "ダーク"
+  },
+  "volumeLabel": {
+    "message": "音量"
+  },
+  "frequencyLabel": {
+    "message": "周波数 (Hz)"
+  },
+  "left": {
+    "message": "左"
+  },
+  "right": {
+    "message": "右"
+  }
+}

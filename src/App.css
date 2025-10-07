@@ -1,0 +1,118 @@
+.app-container {
+  padding: 20px;
+  min-width: 300px;
+  text-align: center;
+  min-height: 300px;
+}
+
+.app-container.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.app-container.dark {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+.settings-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+.settings-button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.settings-button.light {
+  background-color: #f0f0f0;
+  color: #000000;
+}
+
+.settings-button.dark {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+.subtitle {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.subtitle.light {
+  color: #666;
+}
+
+.subtitle.dark {
+  color: #b0b0b0;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.channel-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 30px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.speaker-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.channel-button.light {
+  background-color: #f0f0f0;
+  color: #000000;
+}
+
+.channel-button.dark {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+.channel-button.active {
+  background-color: #4caf50;
+  color: white;
+}
+
+.stop-button {
+  padding: 15px 30px;
+  font-size: 14px;
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.status-text {
+  font-size: 12px;
+  margin-top: 20px;
+}
+
+.status-text.light {
+  color: #999;
+}
+
+.status-text.dark {
+  color: #888;
+}

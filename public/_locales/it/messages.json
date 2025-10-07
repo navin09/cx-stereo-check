@@ -1,0 +1,64 @@
+{
+  "extensionName": {
+    "message": "Stereo Check"
+  },
+  "extensionDescription": {
+    "message": "Testa i canali delle tue cuffie/auricolari per assicurarti che sinistra e destra siano posizionati correttamente"
+  },
+  "appTitle": {
+    "message": "🎧 Stereo Check"
+  },
+  "subtitle": {
+    "message": "Testa i canali delle tue cuffie"
+  },
+  "leftButton": {
+    "message": "SINISTRA"
+  },
+  "rightButton": {
+    "message": "DESTRA"
+  },
+  "stopButton": {
+    "message": "■ FERMA"
+  },
+  "statusPlaying": {
+    "message": "Riproduzione: canale $CHANNEL$",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusIdle": {
+    "message": "Clicca un pulsante per testare"
+  },
+  "settingsButton": {
+    "message": "⚙ Impostazioni"
+  },
+  "settingsTitle": {
+    "message": "Impostazioni"
+  },
+  "backButton": {
+    "message": "← Indietro"
+  },
+  "themeLabel": {
+    "message": "Tema"
+  },
+  "themeLight": {
+    "message": "Chiaro"
+  },
+  "themeDark": {
+    "message": "Scuro"
+  },
+  "volumeLabel": {
+    "message": "Volume"
+  },
+  "frequencyLabel": {
+    "message": "Frequenza (Hz)"
+  },
+  "left": {
+    "message": "SINISTRA"
+  },
+  "right": {
+    "message": "DESTRA"
+  }
+}

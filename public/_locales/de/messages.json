@@ -1,0 +1,64 @@
+{
+  "extensionName": {
+    "message": "Stereo Check"
+  },
+  "extensionDescription": {
+    "message": "Testen Sie Ihre Kopfhörer-/Ohrhörerkanäle, um sicherzustellen, dass links und rechts richtig positioniert sind"
+  },
+  "appTitle": {
+    "message": "🎧 Stereo Check"
+  },
+  "subtitle": {
+    "message": "Testen Sie Ihre Kopfhörerkanäle"
+  },
+  "leftButton": {
+    "message": "LINKS"
+  },
+  "rightButton": {
+    "message": "RECHTS"
+  },
+  "stopButton": {
+    "message": "■ STOPP"
+  },
+  "statusPlaying": {
+    "message": "Wiedergabe: $CHANNEL$ Kanal",
+    "placeholders": {
+      "channel": {
+        "content": "$1"
+      }
+    }
+  },
+  "statusIdle": {
+    "message": "Klicken Sie auf eine Schaltfläche zum Testen"
+  },
+  "settingsButton": {
+    "message": "⚙ Einstellungen"
+  },
+  "settingsTitle": {
+    "message": "Einstellungen"
+  },
+  "backButton": {
+    "message": "← Zurück"
+  },
+  "themeLabel": {
+    "message": "Thema"
+  },
+  "themeLight": {
+    "message": "Hell"
+  },
+  "themeDark": {
+    "message": "Dunkel"
+  },
+  "volumeLabel": {
+    "message": "Lautstärke"
+  },
+  "frequencyLabel": {
+    "message": "Frequenz (Hz)"
+  },
+  "left": {
+    "message": "LINKS"
+  },
+  "right": {
+    "message": "RECHTS"
+  }
+}
