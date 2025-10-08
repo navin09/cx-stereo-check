@@ -10,7 +10,7 @@ icons:
 	cp icons/*.png public/icons/
 	@echo "Done! Icons generated with transparency"
 
-build: icons
+build:
 	npm run build
 
 # Package extension into .crx file
