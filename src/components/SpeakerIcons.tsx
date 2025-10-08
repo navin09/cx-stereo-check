@@ -1,5 +1,5 @@
 interface SpeakerIconProps {
-  className?: string
+  className?: string;
 }
 
 // Left speaker icon - pointing left (mirrored)
@@ -31,7 +31,7 @@ export const LeftSpeakerIcon = ({ className }: SpeakerIconProps) => (
       strokeLinejoin="round"
     />
   </svg>
-)
+);
 
 // Right speaker icon - pointing right
 export const RightSpeakerIcon = ({ className }: SpeakerIconProps) => (
@@ -62,4 +62,4 @@ export const RightSpeakerIcon = ({ className }: SpeakerIconProps) => (
       strokeLinejoin="round"
     />
   </svg>
-)
+);
