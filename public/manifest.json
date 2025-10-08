@@ -4,8 +4,10 @@
   "version": "1.0.0",
   "description": "__MSG_extensionDescription__",
   "default_locale": "en",
-  "minimum_chrome_version": "59",
-  "permissions": ["storage"],
+  "minimum_chrome_version": "88",
+  "permissions": [
+    "storage"
+  ],
   "icons": {
     "16": "icons/icon16.png",
     "48": "icons/icon48.png",
