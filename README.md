@@ -85,3 +85,7 @@ This means:
 - You must share the source code of any modifications
 - Derivative works must also be licensed under GPLv3
 - Commercial use requires providing source code under GPLv3
+
+### Fonts
+
+The bundled fonts in `public/fonts/` are cut-down versions of [Geist and Geist Mono](https://github.com/vercel/geist-font), licensed under the SIL Open Font License 1.1 — see [public/fonts/OFL.txt](public/fonts/OFL.txt). They are not covered by the GPLv3.
