@@ -6,7 +6,7 @@
     "message": "헤드폰/이어폰 채널을 테스트하여 좌우가 올바르게 배치되었는지 확인합니다"
   },
   "appTitle": {
-    "message": "🎧 Stereo Check"
+    "message": "Stereo Check"
   },
   "subtitle": {
     "message": "헤드폰 채널 테스트"
@@ -18,7 +18,7 @@
     "message": "오른쪽"
   },
   "stopButton": {
-    "message": "■ 정지"
+    "message": "정지"
   },
   "statusPlaying": {
     "message": "재생 중: $CHANNEL$ 채널",
@@ -29,16 +29,16 @@
     }
   },
   "statusIdle": {
-    "message": "버튼을 클릭하여 테스트"
+    "message": "한쪽을 클릭하여 테스트"
   },
   "settingsButton": {
-    "message": "⚙ 설정"
+    "message": "설정"
   },
   "settingsTitle": {
     "message": "설정"
   },
   "backButton": {
-    "message": "← 뒤로"
+    "message": "뒤로"
   },
   "themeLabel": {
     "message": "테마"
@@ -53,12 +53,18 @@
     "message": "볼륨"
   },
   "frequencyLabel": {
-    "message": "주파수 (Hz)"
+    "message": "주파수"
   },
   "left": {
     "message": "왼쪽"
   },
   "right": {
     "message": "오른쪽"
+  },
+  "live": {
+    "message": "재생 중"
+  },
+  "savedAutomatically": {
+    "message": "변경 사항은 자동으로 저장됩니다"
   }
 }

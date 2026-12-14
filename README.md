@@ -15,6 +15,10 @@ A simple Chrome extension to test whether you're wearing your headphones or earp
 
 ## Installation
 
+### Chrome Web Store
+
+Install Stereo Check from the [Chrome Web Store](https://chromewebstore.google.com/detail/stereo-check/kbkmcgebeedbpjoljincmjkikebihhag).
+
 ### Development Mode
 
 1. Clone the repository

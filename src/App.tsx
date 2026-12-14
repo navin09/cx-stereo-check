@@ -1,8 +1,9 @@
 import { useState, useRef, useEffect } from "react";
 import "./App.css";
 import { Settings, type AppSettings } from "./components/Settings";
+import { ChannelTile, type Channel } from "./components/ChannelTile";
+import { SlidersIcon, VolumeIcon, WaveformIcon } from "./components/Icons";
 import { t } from "./utils/i18n";
-import { LeftSpeakerIcon, RightSpeakerIcon } from "./components/SpeakerIcons";
 
 // Detect system theme preference
 const getSystemTheme = (): "light" | "dark" => {
@@ -21,7 +22,7 @@ const DEFAULT_SETTINGS: AppSettings = {
 };
 
 function App() {
-  const [playing, setPlaying] = useState<"left" | "right" | null>(null);
+  const [playing, setPlaying] = useState<Channel | null>(null);
   const [showSettings, setShowSettings] = useState(false);
   const [settings, setSettings] = useState<AppSettings>(DEFAULT_SETTINGS);
   const audioContextRef = useRef<AudioContext | null>(null);
@@ -72,6 +73,10 @@ function App() {
     };
   }, []);
 
+  useEffect(() => {
+    document.documentElement.dataset.theme = settings.theme;
+  }, [settings.theme]);
+
   const handleSettingsChange = (newSettings: AppSettings) => {
     setSettings(newSettings);
     // Save to chrome.storage
@@ -80,7 +85,7 @@ function App() {
     }
   };
 
-  const playChannel = (channel: "left" | "right") => {
+  const playChannel = (channel: Channel) => {
     stopAudio();
 
     const audioContext = audioContextRef.current;
@@ -141,54 +146,81 @@ function App() {
     );
   }
 
-  const themeClass = settings.theme === "dark" ? "dark" : "light";
+  const tileState = (channel: Channel) =>
+    playing === channel ? "active" : playing ? "silent" : "idle";
+  const frequencyText = `${settings.frequency} Hz`;
+  const volumeText = `${Math.round(settings.volume * 100)}%`;
 
   return (
-    <div className={`app-container ${themeClass}`}>
-      <div className="settings-header">
+    <main className="app">
+      <header className="app-header">
+        <div className="brand">
+          <span className="brand-mark" aria-hidden="true">
+            <span />
+            <span />
+          </span>
+          <div>
+            <h1 className="brand-title">{t("appTitle")}</h1>
+            <p className="brand-subtitle">{t("subtitle")}</p>
+          </div>
+        </div>
         <button
+          type="button"
+          className="icon-button"
           onClick={() => setShowSettings(true)}
-          className={`settings-button ${themeClass}`}
+          aria-label={t("settingsButton")}
+          title={t("settingsButton")}
         >
-          {t("settingsButton")}
+          <SlidersIcon />
         </button>
+      </header>
+
+      <div className="stage">
+        {(["left", "right"] as const).map((channel) => (
+          <ChannelTile
+            key={channel}
+            channel={channel}
+            state={tileState(channel)}
+            frequency={settings.frequency}
+            onPlay={playChannel}
+          />
+        ))}
       </div>
 
-      <h1>{t("appTitle")}</h1>
-      <p className={`subtitle ${themeClass}`}>{t("subtitle")}</p>
+      <footer className="app-footer" data-playing={playing ?? undefined}>
+        <div className="status-row">
+          <span className="status-dot" aria-hidden="true" />
+          <p className="status-text" role="status">
+            {playing ? t("statusPlaying", t(playing)) : t("statusIdle")}
+          </p>
+          {playing && (
+            <span className="status-meta mono">
+              {frequencyText} · {volumeText}
+            </span>
+          )}
+        </div>
 
-      <div className="button-group">
-        <button
-          onClick={() => playChannel("left")}
-          className={`channel-button ${themeClass} ${
-            playing === "left" ? "active" : ""
-          }`}
-        >
-          <LeftSpeakerIcon className="speaker-icon" />
-          <span>{t("leftButton")}</span>
-        </button>
-
-        <button
-          onClick={() => playChannel("right")}
-          className={`channel-button ${themeClass} ${
-            playing === "right" ? "active" : ""
-          }`}
-        >
-          <span>{t("rightButton")}</span>
-          <RightSpeakerIcon className="speaker-icon" />
-        </button>
-      </div>
-
-      {playing && (
-        <button onClick={stopAudio} className="stop-button">
-          {t("stopButton")}
-        </button>
-      )}
-
-      <p className={`status-text ${themeClass}`}>
-        {playing ? t("statusPlaying", t(playing)) : t("statusIdle")}
-      </p>
-    </div>
+        {playing ? (
+          <button type="button" className="stop-button" onClick={stopAudio}>
+            <span className="stop-square" aria-hidden="true" />
+            {t("stopButton")}
+          </button>
+        ) : (
+          <div className="tone-chips">
+            <span className="tone-chip">
+              <WaveformIcon size={12} />
+              <span className="sr-only">{t("frequencyLabel")}</span>
+              <span className="mono">{frequencyText}</span>
+            </span>
+            <span className="tone-chip">
+              <VolumeIcon size={12} level={settings.volume} />
+              <span className="sr-only">{t("volumeLabel")}</span>
+              <span className="mono">{volumeText}</span>
+            </span>
+          </div>
+        )}
+      </footer>
+    </main>
   );
 }
 

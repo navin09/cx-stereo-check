@@ -4,7 +4,7 @@ all: build
 icons:
 	@echo "Generating PNG icons from SVG..."
 	@command -v convert >/dev/null 2>&1 || { echo "Error: ImageMagick not installed. Run: sudo apt install imagemagick"; exit 1; }
-	cd icons && convert -background none icon.svg -resize 16x16 icon16.png
+	cd icons && convert -background none icon-16.svg -resize 16x16 icon16.png
 	cd icons && convert -background none icon.svg -resize 48x48 icon48.png
 	cd icons && convert -background none icon.svg -resize 128x128 icon128.png
 	cp icons/*.png public/icons/

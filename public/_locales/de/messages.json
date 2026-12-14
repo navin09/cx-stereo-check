@@ -6,7 +6,7 @@
     "message": "Testen Sie Ihre Kopfhörer-/Ohrhörerkanäle, um sicherzustellen, dass links und rechts richtig positioniert sind"
   },
   "appTitle": {
-    "message": "🎧 Stereo Check"
+    "message": "Stereo Check"
   },
   "subtitle": {
     "message": "Testen Sie Ihre Kopfhörerkanäle"
@@ -18,7 +18,7 @@
     "message": "RECHTS"
   },
   "stopButton": {
-    "message": "■ STOPP"
+    "message": "Stopp"
   },
   "statusPlaying": {
     "message": "Wiedergabe: $CHANNEL$ Kanal",
@@ -29,16 +29,16 @@
     }
   },
   "statusIdle": {
-    "message": "Klicken Sie auf eine Schaltfläche zum Testen"
+    "message": "Klicken Sie auf eine Seite zum Testen"
   },
   "settingsButton": {
-    "message": "⚙ Einstellungen"
+    "message": "Einstellungen"
   },
   "settingsTitle": {
     "message": "Einstellungen"
   },
   "backButton": {
-    "message": "← Zurück"
+    "message": "Zurück"
   },
   "themeLabel": {
     "message": "Thema"
@@ -53,12 +53,18 @@
     "message": "Lautstärke"
   },
   "frequencyLabel": {
-    "message": "Frequenz (Hz)"
+    "message": "Frequenz"
   },
   "left": {
     "message": "LINKS"
   },
   "right": {
     "message": "RECHTS"
+  },
+  "live": {
+    "message": "LIVE"
+  },
+  "savedAutomatically": {
+    "message": "Änderungen werden automatisch gespeichert"
   }
 }

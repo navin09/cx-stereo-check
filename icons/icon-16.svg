@@ -1,0 +1,8 @@
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <!-- Toolbar size: the tile fills the canvas so it doesn't shrink to a speck -->
+  <rect x="0" y="0" width="16" height="16" rx="4" fill="#121417"/>
+  <rect x="0.5" y="0.5" width="15" height="15" rx="3.5" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+
+  <circle cx="4.9" cy="8" r="2.4" fill="#2B59FF"/>
+  <circle cx="11.1" cy="8" r="2.4" fill="#D7301F"/>
+</svg>

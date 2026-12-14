@@ -6,7 +6,7 @@
     "message": "Test your headphone/earphone channels to ensure left and right are positioned correctly"
   },
   "appTitle": {
-    "message": "🎧 Stereo Check"
+    "message": "Stereo Check"
   },
   "subtitle": {
     "message": "Test your headphone channels"
@@ -18,7 +18,7 @@
     "message": "RIGHT"
   },
   "stopButton": {
-    "message": "■ STOP"
+    "message": "Stop"
   },
   "statusPlaying": {
     "message": "Playing: $CHANNEL$ channel",
@@ -29,16 +29,16 @@
     }
   },
   "statusIdle": {
-    "message": "Click a button to test"
+    "message": "Click a side to test"
   },
   "settingsButton": {
-    "message": "⚙ Settings"
+    "message": "Settings"
   },
   "settingsTitle": {
     "message": "Settings"
   },
   "backButton": {
-    "message": "← Back"
+    "message": "Back"
   },
   "themeLabel": {
     "message": "Theme"
@@ -53,12 +53,18 @@
     "message": "Volume"
   },
   "frequencyLabel": {
-    "message": "Frequency (Hz)"
+    "message": "Frequency"
   },
   "left": {
     "message": "LEFT"
   },
   "right": {
     "message": "RIGHT"
+  },
+  "live": {
+    "message": "LIVE"
+  },
+  "savedAutomatically": {
+    "message": "Changes are saved automatically"
   }
 }

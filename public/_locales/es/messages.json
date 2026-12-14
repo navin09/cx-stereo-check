@@ -6,7 +6,7 @@
     "message": "Prueba los canales de tus auriculares para asegurarte de que el izquierdo y el derecho están posicionados correctamente"
   },
   "appTitle": {
-    "message": "🎧 Stereo Check"
+    "message": "Stereo Check"
   },
   "subtitle": {
     "message": "Prueba los canales de tus auriculares"
@@ -18,7 +18,7 @@
     "message": "DERECHO"
   },
   "stopButton": {
-    "message": "■ DETENERSE"
+    "message": "Detener"
   },
   "statusPlaying": {
     "message": "Reproduciendo: canal $CHANNEL$",
@@ -29,16 +29,16 @@
     }
   },
   "statusIdle": {
-    "message": "Haz clic en un botón para probar"
+    "message": "Haz clic en un lado para probar"
   },
   "settingsButton": {
-    "message": "⚙ Configuración"
+    "message": "Configuración"
   },
   "settingsTitle": {
     "message": "Configuración"
   },
   "backButton": {
-    "message": "← Atrás"
+    "message": "Atrás"
   },
   "themeLabel": {
     "message": "Tema"
@@ -53,12 +53,18 @@
     "message": "Volumen"
   },
   "frequencyLabel": {
-    "message": "Frecuencia (Hz)"
+    "message": "Frecuencia"
   },
   "left": {
     "message": "IZQUIERDO"
   },
   "right": {
     "message": "DERECHO"
+  },
+  "live": {
+    "message": "EN VIVO"
+  },
+  "savedAutomatically": {
+    "message": "Los cambios se guardan automáticamente"
   }
 }

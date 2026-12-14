@@ -6,7 +6,7 @@
     "message": "ヘッドフォン/イヤホンのチャンネルをテストして、左右が正しく配置されているか確認します"
   },
   "appTitle": {
-    "message": "🎧 Stereo Check"
+    "message": "Stereo Check"
   },
   "subtitle": {
     "message": "ヘッドフォンチャンネルをテスト"
@@ -18,7 +18,7 @@
     "message": "右"
   },
   "stopButton": {
-    "message": "■ 停止"
+    "message": "停止"
   },
   "statusPlaying": {
     "message": "再生中: $CHANNEL$ チャンネル",
@@ -29,16 +29,16 @@
     }
   },
   "statusIdle": {
-    "message": "ボタンをクリックしてテスト"
+    "message": "左右どちらかをクリックしてテスト"
   },
   "settingsButton": {
-    "message": "⚙ 設定"
+    "message": "設定"
   },
   "settingsTitle": {
     "message": "設定"
   },
   "backButton": {
-    "message": "← 戻る"
+    "message": "戻る"
   },
   "themeLabel": {
     "message": "テーマ"
@@ -53,12 +53,18 @@
     "message": "音量"
   },
   "frequencyLabel": {
-    "message": "周波数 (Hz)"
+    "message": "周波数"
   },
   "left": {
     "message": "左"
   },
   "right": {
     "message": "右"
+  },
+  "live": {
+    "message": "再生中"
+  },
+  "savedAutomatically": {
+    "message": "変更は自動的に保存されます"
   }
 }
